@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-11-30T17:02:49.3563806",
+  "fechaHoraActualizacion": "2026-11-30T17:32:49.652468",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -181,7 +181,7 @@
         },
         {
           "tecnico": "Borja Lombardero",
-          "horas": 45.25
+          "horas": 46.0
         },
         {
           "tecnico": "Eduardo Gargantiel",
