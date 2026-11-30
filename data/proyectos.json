@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-11-27T13:19:36.1522366",
+  "fechaHoraActualizacion": "2026-11-30T08:47:55.0880588",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -181,7 +181,7 @@
         },
         {
           "tecnico": "Borja Lombardero",
-          "horas": 43.25
+          "horas": 45.25
         },
         {
           "tecnico": "Eduardo Gargantiel",
@@ -235,7 +235,7 @@
         },
         {
           "tecnico": "Pablo Jesús Rodríguez",
-          "horas": 182.666666
+          "horas": 188.666666
         },
         {
           "tecnico": "Eduardo Gargantiel",
@@ -319,7 +319,7 @@
         },
         {
           "tecnico": "Eduardo Gargantiel",
-          "horas": 33.0
+          "horas": 39.0
         }
       ]
     },
@@ -1047,7 +1047,7 @@
       "observacionesGlobal": "",
       "entregasMRP": [
         {
-          "estado": "Nueva",
+          "estado": "Asignada",
           "nEntrega": "1",
           "entrega": "BASTIDORES Y RIGIDIZADORES",
           "pesoTotalEstructura": 0.0
