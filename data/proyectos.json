@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-11-30T11:09:33.5408682",
+  "fechaHoraActualizacion": "2026-11-30T11:39:33.4435598",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -298,7 +298,7 @@
           "pesoTotalEstructura": 0.0
         },
         {
-          "estado": "Pdte.Registrar",
+          "estado": "Registrada",
           "nEntrega": "4",
           "entrega": "TORRE DE ARRIOSTRADO 1",
           "pesoTotalEstructura": 104179.0
