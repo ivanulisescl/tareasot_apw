@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-01T10:01:39.978412",
+  "fechaHoraActualizacion": "2026-12-01T10:31:39.6120619",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -8,7 +8,7 @@
       "ofertaReferencia": "OF2504155R15",
       "nombreProyecto": "CAPUA",
       "pais": "Italia",
-      "fechaVenta": "2026-11-15",
+      "fechaVenta": "2026-11-13",
       "cliente": "Nolecom",
       "integrador": "Zikoo",
       "importeEur": 1950000.0,
@@ -19,10 +19,10 @@
       "numeroPaletas": 10243,
       "alturaTotalMm": 11750,
       "jefeProyecto": "Javier R.",
-      "delineantePrincipal": "Pablo Jesús",
+      "delineantePrincipal": "Pablo Jesús o Daniel R.",
       "delineanteApoyo1": "",
       "delineanteApoyo2": "",
-      "inicioMontaje": "2027-03-02",
+      "inicioMontaje": "2027-02-28",
       "duracionMontajeDias": 90,
       "tipoTransporte": "Terrestre",
       "transitoDias": 3,
@@ -89,7 +89,7 @@
       "ofertaReferencia": "OF2602716R1",
       "nombreProyecto": "GOLDEN PET FOODS (HÚMEDO)",
       "pais": "España",
-      "fechaVenta": "2026-11-12",
+      "fechaVenta": "2026-11-10",
       "cliente": "SIGNODE",
       "integrador": "SIGNODE",
       "importeEur": 244391.0,
@@ -103,13 +103,13 @@
       "delineantePrincipal": "Rubén S.",
       "delineanteApoyo1": "",
       "delineanteApoyo2": "",
-      "inicioMontaje": "2027-03-02",
+      "inicioMontaje": "2027-02-28",
       "duracionMontajeDias": 30,
       "tipoTransporte": "Terrestre",
       "transitoDias": 3,
       "planoValidacion": "No",
       "fechaValidacionPlano": "",
-      "observacionesGlobal": "",
+      "observacionesGlobal": "Enviado plano validación",
       "entregasMRP": [
         {
           "estado": "Asignada",
@@ -127,12 +127,12 @@
     },
     {
       "idProyecto": 67,
-      "estado": "En desarrollo",
+      "estado": "Ingeniería finalizada",
       "numeroPedido": "PVP_1480",
       "ofertaReferencia": "OF2407556R1",
       "nombreProyecto": "LACTALIS",
       "pais": "España",
-      "fechaVenta": "2026-10-07",
+      "fechaVenta": "2026-10-05",
       "cliente": "Lactalis",
       "integrador": "Signode",
       "importeEur": 227000.0,
@@ -146,13 +146,14 @@
       "delineantePrincipal": "Rubén S.",
       "delineanteApoyo1": "Eduardo G.",
       "delineanteApoyo2": "",
-      "inicioMontaje": "2027-01-10",
+      "inicioMontaje": "2027-01-08",
       "tipoTransporte": "Terrestre",
       "transitoDias": 3,
       "planoValidacion": "Sí",
       "fechaValidacionPlano": "",
       "entregadoProduccionPorc": 100,
       "planosMontajeRealizadosPorc": 100,
+      "planosMontajePublicadosPorc": 100,
       "observacionesGlobal": "",
       "entregasMRP": [
         {
@@ -174,10 +175,10 @@
           "pesoTotalEstructura": 66.0
         },
         {
-          "estado": "Aprobada",
+          "estado": "Pdte.Codificar",
           "nEntrega": "3",
           "entrega": "LARGUEROS NUEVOS",
-          "pesoTotalEstructura": 0.0
+          "pesoTotalEstructura": 112.0
         }
       ],
       "tiempos": [
@@ -256,7 +257,7 @@
       "ofertaReferencia": "OF2603350R0",
       "nombreProyecto": "FAMILY CASH",
       "pais": "España",
-      "fechaVenta": "2026-07-16",
+      "fechaVenta": "2026-07-14",
       "cliente": "Family Cash",
       "integrador": "Toyota",
       "importeEur": 5345000.0,
@@ -270,14 +271,14 @@
       "delineantePrincipal": "Daniel R.",
       "delineanteApoyo1": "Nuria S.",
       "delineanteApoyo2": "Pablo Jesús",
-      "inicioMontaje": "2026-02-25",
+      "inicioMontaje": "2026-02-23",
       "duracionMontajeDias": 210,
       "tipoTransporte": "Terrestre",
       "transitoDias": 3,
       "planoValidacion": "Sí",
-      "fechaValidacionPlano": "2026-11-22",
+      "fechaValidacionPlano": "2026-11-20",
       "entregadoProduccionPorc": 75,
-      "observacionesGlobal": "Esta semana sacaremos rigidizadores y torre de la derecha. Pendiente validación pórticos.",
+      "observacionesGlobal": "Pendiente validación pórticos. Próximas entregas cerchas y soportes sprinklers.",
       "entregasMRP": [
         {
           "estado": "Registrada",
