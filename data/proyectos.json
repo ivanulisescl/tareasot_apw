@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-01T13:38:56.2016808",
+  "fechaHoraActualizacion": "2026-12-01T16:20:42.7311116",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -175,7 +175,7 @@
           "pesoTotalEstructura": 66.0
         },
         {
-          "estado": "AsignadaProg",
+          "estado": "Registrada",
           "nEntrega": "3",
           "entrega": "LARGUEROS NUEVOS",
           "pesoTotalEstructura": 112.0
@@ -1656,7 +1656,7 @@
           "pesoTotalEstructura": 416.0
         },
         {
-          "estado": "Asignada",
+          "estado": "Pdte.Aprobacion",
           "nEntrega": "19",
           "entrega": "MALLA ANTICAIDA",
           "pesoTotalEstructura": 0.0
