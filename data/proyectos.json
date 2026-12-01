@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-01T11:01:39.7288535",
+  "fechaHoraActualizacion": "2026-12-01T11:38:56.6310096",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -1658,7 +1658,7 @@
         {
           "estado": "Asignada",
           "nEntrega": "19",
-          "entrega": "PASARELA EXTERIOR",
+          "entrega": "MALLA ANTICAIDA",
           "pesoTotalEstructura": 0.0
         },
         {
