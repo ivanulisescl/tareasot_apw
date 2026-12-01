@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-01T08:53:11.4497546",
+  "fechaHoraActualizacion": "2026-12-01T10:01:39.978412",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -174,7 +174,7 @@
           "pesoTotalEstructura": 66.0
         },
         {
-          "estado": "Pdte.Aprobacion",
+          "estado": "Aprobada",
           "nEntrega": "3",
           "entrega": "LARGUEROS NUEVOS",
           "pesoTotalEstructura": 0.0
