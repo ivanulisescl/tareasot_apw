@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-01T16:20:42.7311116",
+  "fechaHoraActualizacion": "2026-12-01T16:50:42.0825872",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -78,7 +78,7 @@
       "tiempos": [
         {
           "tecnico": "Rubén Suárez",
-          "horas": 8.75
+          "horas": 17.0
         }
       ]
     },
