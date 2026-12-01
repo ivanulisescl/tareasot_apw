@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-11-30T17:32:49.652468",
+  "fechaHoraActualizacion": "2026-12-01T08:41:34.9754693",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -172,6 +172,12 @@
           "nEntrega": "2",
           "entrega": "DISTANCIADORES",
           "pesoTotalEstructura": 66.0
+        },
+        {
+          "estado": "Asignada",
+          "nEntrega": "3",
+          "entrega": "LARGUEROS NUEVOS",
+          "pesoTotalEstructura": 0.0
         }
       ],
       "tiempos": [
@@ -235,7 +241,7 @@
         },
         {
           "tecnico": "Pablo Jesús Rodríguez",
-          "horas": 188.666666
+          "horas": 196.416666
         },
         {
           "tecnico": "Eduardo Gargantiel",
