@@ -1,5 +1,5 @@
 {
-  "fechaHoraCreacion": "2026-12-02T12:42:01.4265742",
+  "fechaHoraCreacion": "2026-12-02T13:12:01.4518041",
   "tareasPorAnio": {
     "2024": [
       {
@@ -499,7 +499,7 @@
         "septiembre": 282,
         "octubre": 280,
         "noviembre": 254,
-        "diciembre": 28
+        "diciembre": 29
       },
       {
         "accion": "Ofertas Desarrolladas Ingeniería",
@@ -559,7 +559,7 @@
         "septiembre": 57,
         "octubre": 52,
         "noviembre": 32,
-        "diciembre": 3
+        "diciembre": 4
       },
       {
         "accion": "Ofertas Desarrolladas Automáticos",
@@ -589,7 +589,7 @@
         "septiembre": 5,
         "octubre": 9,
         "noviembre": 8,
-        "diciembre": 0
+        "diciembre": 1
       },
       {
         "accion": "Pedidos Desarrollados Automáticos",
@@ -604,7 +604,7 @@
         "septiembre": 10,
         "octubre": 27,
         "noviembre": 11,
-        "diciembre": 1
+        "diciembre": 2
       },
       {
         "accion": "Ofertas Creadas ISAs",
