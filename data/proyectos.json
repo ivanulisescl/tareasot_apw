@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-02T13:12:03.2565714",
+  "fechaHoraActualizacion": "2026-12-03T08:43:49.4457808",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -40,7 +40,7 @@
       "tiempos": [
         {
           "tecnico": "Javier Rodríguez",
-          "horas": 3.0
+          "horas": 6.0
         }
       ]
     },
@@ -83,7 +83,7 @@
       "tiempos": [
         {
           "tecnico": "Rubén Suárez",
-          "horas": 17.0
+          "horas": 25.25
         }
       ]
     },
@@ -327,7 +327,7 @@
         },
         {
           "tecnico": "Pablo Jesús Rodríguez",
-          "horas": 111.0
+          "horas": 119.25
         },
         {
           "tecnico": "Eduardo Gargantiel",
@@ -1058,12 +1058,6 @@
       "planosMontajePublicadosPorc": 100,
       "observacionesGlobal": "",
       "entregasMRP": [
-        {
-          "estado": "Compras",
-          "nEntrega": "1",
-          "entrega": "BASTIDORES Y RIGIDIZADORES",
-          "pesoTotalEstructura": 48.0
-        },
         {
           "estado": "Registrada",
           "nEntrega": "1",
