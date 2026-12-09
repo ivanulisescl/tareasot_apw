@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-09T15:41:19.4477482",
+  "fechaHoraActualizacion": "2026-12-09T16:11:18.8439489",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -1195,7 +1195,7 @@
       "ofertaReferencia": "OF2500882R4",
       "nombreProyecto": "TOMELLOSO",
       "pais": "ESPAÑA",
-      "fechaVenta": "2025-08-31",
+      "fechaVenta": "2025-08-29",
       "cliente": "VIRGEN DE LAS VIÑAS",
       "integrador": "SIGNODE",
       "importeEur": 2445000.0,
@@ -1209,7 +1209,7 @@
       "delineantePrincipal": "Rubén S.",
       "delineanteApoyo1": "Eduardo G.",
       "delineanteApoyo2": "",
-      "inicioMontaje": "2026-12-20",
+      "inicioMontaje": "2027-04-03",
       "duracionMontajeDias": 150,
       "tipoTransporte": "Terrestre",
       "transitoDias": 3,
