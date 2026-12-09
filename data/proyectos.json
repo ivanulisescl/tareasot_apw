@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-09T16:11:18.8439489",
+  "fechaHoraActualizacion": "2026-12-09T16:41:18.8616309",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -251,7 +251,7 @@
         },
         {
           "tecnico": "Eduardo Gargantiel",
-          "horas": 13.0
+          "horas": 14.75
         }
       ]
     },
