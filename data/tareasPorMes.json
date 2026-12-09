@@ -1,5 +1,5 @@
 {
-  "fechaHoraCreacion": "2026-12-09T11:29:30.4690071",
+  "fechaHoraCreacion": "2026-12-09T11:59:30.5289439",
   "tareasPorAnio": {
     "2024": [
       {
@@ -514,7 +514,7 @@
         "septiembre": 239,
         "octubre": 260,
         "noviembre": 250,
-        "diciembre": 63
+        "diciembre": 64
       },
       {
         "accion": "Pedidos Creados Ingeniería",
@@ -529,7 +529,7 @@
         "septiembre": 155,
         "octubre": 204,
         "noviembre": 219,
-        "diciembre": 48
+        "diciembre": 53
       },
       {
         "accion": "Pedidos Desarrollados Ingeniería",
@@ -544,7 +544,7 @@
         "septiembre": 123,
         "octubre": 160,
         "noviembre": 174,
-        "diciembre": 38
+        "diciembre": 39
       },
       {
         "accion": "Ofertas Creadas Automáticos",
