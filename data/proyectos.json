@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-10T17:13:16.5214577",
+  "fechaHoraActualizacion": "2026-12-10T17:43:16.4498654",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -40,7 +40,7 @@
       "tiempos": [
         {
           "tecnico": "Javier Rodríguez",
-          "horas": 6.0
+          "horas": 13.0
         }
       ]
     },
