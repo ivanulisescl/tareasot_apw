@@ -1,15 +1,15 @@
 {
-  "fechaHoraActualizacion": "2026-12-09T17:41:33.0152225",
+  "fechaHoraActualizacion": "2026-12-10T08:26:00.6451403",
   "categorias": {
     "Ingeniería": {
-      "ofertasEntradas": 14,
-      "ofertasSalidas": 6,
+      "ofertasEntradas": 9,
+      "ofertasSalidas": 2,
       "pedidosEntradas": 7,
-      "pedidosSalidas": 6
+      "pedidosSalidas": 0
     },
     "Automáticos": {
-      "ofertasEntradas": 3,
-      "ofertasSalidas": 2,
+      "ofertasEntradas": 4,
+      "ofertasSalidas": 0,
       "pedidosEntradas": 1,
       "pedidosSalidas": 0
     },
@@ -17,13 +17,13 @@
       "ofertasEntradas": 0,
       "ofertasSalidas": 0,
       "pedidosEntradas": 0,
-      "pedidosSalidas": 1
+      "pedidosSalidas": 0
     },
     "VE": {
       "ofertasEntradas": 0,
       "ofertasSalidas": 0,
       "pedidosEntradas": 3,
-      "pedidosSalidas": 3
+      "pedidosSalidas": 0
     }
   }
 }
