@@ -1,23 +1,23 @@
 {
   "Actual": {
-    "Nuevas": 30,
+    "Nuevas": 34,
     "Incompletas": 7,
-    "Definidas": 79,
-    "Asignadas": 117,
+    "Definidas": 78,
+    "Asignadas": 115,
     "PdteRevComercial": 23,
     "Calculadas": 1,
     "PdteComercializados": 0,
-    "Ofertas": 104,
-    "Pedidos": 51,
+    "Ofertas": 105,
+    "Pedidos": 50,
     "Tareas Internas": 1,
     "Ofertas Ing": 90,
-    "Ofertas Autom": 14,
-    "Pedidos Ing": 31,
+    "Ofertas Autom": 15,
+    "Pedidos Ing": 30,
     "Pedidos Autom": 20,
     "Ofertas ISA": 1,
     "Pedidos ISA": 89,
     "Ofertas VE": 1,
-    "Pedidos VE": 10
+    "Pedidos VE": 11
   },
   "dias": [
     {
