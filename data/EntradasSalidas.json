@@ -1,14 +1,14 @@
 {
-  "fechaHoraActualizacion": "2026-12-14T17:12:54.7610655",
+  "fechaHoraActualizacion": "2026-12-14T18:06:26.6728629",
   "categorias": {
     "Ingeniería": {
       "ofertasEntradas": 18,
       "ofertasSalidas": 10,
       "pedidosEntradas": 7,
-      "pedidosSalidas": 8
+      "pedidosSalidas": 9
     },
     "Automáticos": {
-      "ofertasEntradas": 2,
+      "ofertasEntradas": 3,
       "ofertasSalidas": 4,
       "pedidosEntradas": 0,
       "pedidosSalidas": 0
@@ -23,7 +23,7 @@
       "ofertasEntradas": 0,
       "ofertasSalidas": 0,
       "pedidosEntradas": 4,
-      "pedidosSalidas": 3
+      "pedidosSalidas": 4
     }
   }
 }

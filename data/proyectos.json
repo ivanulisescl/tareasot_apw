@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-14T17:12:42.4909802",
+  "fechaHoraActualizacion": "2026-12-14T18:06:16.7203307",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -40,7 +40,7 @@
       "tiempos": [
         {
           "tecnico": "Javier Rodríguez",
-          "horas": 13.0
+          "horas": 20.0
         }
       ]
     },
@@ -130,7 +130,7 @@
       "tiempos": [
         {
           "tecnico": "Rubén Suárez",
-          "horas": 51.0
+          "horas": 59.25
         }
       ]
     },
@@ -251,7 +251,7 @@
         },
         {
           "tecnico": "Pablo Jesús Rodríguez",
-          "horas": 231.916666
+          "horas": 240.166666
         },
         {
           "tecnico": "Eduardo Gargantiel",
