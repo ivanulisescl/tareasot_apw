@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-14T13:22:46.4720073",
+  "fechaHoraActualizacion": "2026-12-14T16:42:42.2749121",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -84,6 +84,10 @@
         {
           "tecnico": "Rubén Suárez",
           "horas": 31.25
+        },
+        {
+          "tecnico": "Eduardo Gargantiel",
+          "horas": 8.25
         }
       ]
     },
@@ -1657,7 +1661,7 @@
           "pesoTotalEstructura": 416.0
         },
         {
-          "estado": "Pdte.Aprobacion",
+          "estado": "Rechazada",
           "nEntrega": "19",
           "entrega": "MALLA ANTICAIDA",
           "pesoTotalEstructura": 0.0
