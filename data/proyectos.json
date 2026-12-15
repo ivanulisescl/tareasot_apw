@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-15T09:57:08.3649452",
+  "fechaHoraActualizacion": "2026-12-15T10:27:07.9142908",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -1833,6 +1833,12 @@
           "nEntrega": "12",
           "entrega": "NUEVOS POSTIZOS",
           "pesoTotalEstructura": 1098.0
+        },
+        {
+          "estado": "Pdte.Codificar",
+          "nEntrega": "13",
+          "entrega": "FORRO LARGUEROS",
+          "pesoTotalEstructura": 260.0
         }
       ],
       "tiempos": [
