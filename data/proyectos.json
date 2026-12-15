@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-15T17:04:27.7989454",
+  "fechaHoraActualizacion": "2026-12-15T17:24:47.6588068",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -44,7 +44,7 @@
         },
         {
           "tecnico": "Javier Rodríguez",
-          "horas": 20.0
+          "horas": 27.0
         }
       ]
     },
@@ -251,7 +251,7 @@
       "tiempos": [
         {
           "tecnico": "Borja Lombardero",
-          "horas": 68.5
+          "horas": 69.5
         },
         {
           "tecnico": "Pablo Jesús Rodríguez",
