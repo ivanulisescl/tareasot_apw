@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-15T12:57:07.4100981",
+  "fechaHoraActualizacion": "2026-12-15T17:04:27.7989454",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -38,6 +38,10 @@
         }
       ],
       "tiempos": [
+        {
+          "tecnico": "Daniel Rodriguez",
+          "horas": 8.25
+        },
         {
           "tecnico": "Javier Rodríguez",
           "horas": 20.0
@@ -87,7 +91,7 @@
         },
         {
           "tecnico": "Eduardo Gargantiel",
-          "horas": 8.25
+          "horas": 10.25
         }
       ]
     },
@@ -130,7 +134,7 @@
       "tiempos": [
         {
           "tecnico": "Rubén Suárez",
-          "horas": 59.25
+          "horas": 67.5
         }
       ]
     },
@@ -1835,7 +1839,7 @@
           "pesoTotalEstructura": 1098.0
         },
         {
-          "estado": "Pdte.Registrar",
+          "estado": "Registrada",
           "nEntrega": "13",
           "entrega": "FORRO LARGUEROS",
           "pesoTotalEstructura": 260.0
