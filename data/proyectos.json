@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-16T11:04:56.715721",
+  "fechaHoraActualizacion": "2026-12-16T11:34:56.8562504",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -1845,6 +1845,12 @@
           "nEntrega": "13",
           "entrega": "FORRO LARGUEROS",
           "pesoTotalEstructura": 260.0
+        },
+        {
+          "estado": "Registrada",
+          "nEntrega": "14",
+          "entrega": "FORROS CARRILES",
+          "pesoTotalEstructura": 40.0
         }
       ],
       "tiempos": [
