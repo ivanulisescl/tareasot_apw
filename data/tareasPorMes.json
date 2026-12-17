@@ -1,5 +1,5 @@
 {
-  "fechaHoraCreacion": "2026-12-16T13:04:55.2108851",
+  "fechaHoraCreacion": "2026-12-17T09:10:44.0013292",
   "tareasPorAnio": {
     "2024": [
       {
@@ -498,8 +498,8 @@
         "agosto": 180,
         "septiembre": 282,
         "octubre": 280,
-        "noviembre": 254,
-        "diciembre": 127
+        "noviembre": 255,
+        "diciembre": 132
       },
       {
         "accion": "Ofertas Desarrolladas Ingeniería",
@@ -514,7 +514,7 @@
         "septiembre": 239,
         "octubre": 260,
         "noviembre": 250,
-        "diciembre": 119
+        "diciembre": 123
       },
       {
         "accion": "Pedidos Creados Ingeniería",
@@ -529,7 +529,7 @@
         "septiembre": 155,
         "octubre": 204,
         "noviembre": 219,
-        "diciembre": 108
+        "diciembre": 111
       },
       {
         "accion": "Pedidos Desarrollados Ingeniería",
@@ -544,7 +544,7 @@
         "septiembre": 123,
         "octubre": 160,
         "noviembre": 174,
-        "diciembre": 74
+        "diciembre": 81
       },
       {
         "accion": "Ofertas Creadas Automáticos",
@@ -559,7 +559,7 @@
         "septiembre": 57,
         "octubre": 52,
         "noviembre": 32,
-        "diciembre": 38
+        "diciembre": 41
       },
       {
         "accion": "Ofertas Desarrolladas Automáticos",
@@ -574,7 +574,7 @@
         "septiembre": 57,
         "octubre": 51,
         "noviembre": 41,
-        "diciembre": 20
+        "diciembre": 21
       },
       {
         "accion": "Pedidos Creados Automáticos",
@@ -649,7 +649,7 @@
         "septiembre": 11,
         "octubre": 27,
         "noviembre": 12,
-        "diciembre": 1
+        "diciembre": 2
       },
       {
         "accion": "Ofertas Creadas VEs",
@@ -694,7 +694,7 @@
         "septiembre": 5,
         "octubre": 7,
         "noviembre": 2,
-        "diciembre": 4
+        "diciembre": 5
       },
       {
         "accion": "Pedidos Desarrollados VEs",
@@ -724,7 +724,7 @@
         "septiembre": 13,
         "octubre": 21,
         "noviembre": 29,
-        "diciembre": 9
+        "diciembre": 10
       }
     ],
     "2027": []
