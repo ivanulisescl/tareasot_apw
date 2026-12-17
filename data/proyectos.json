@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-17T16:01:01.4465266",
+  "fechaHoraActualizacion": "2026-12-17T16:31:00.9225139",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -1667,10 +1667,10 @@
           "pesoTotalEstructura": 416.0
         },
         {
-          "estado": "Aprobada",
+          "estado": "Compras",
           "nEntrega": "19",
           "entrega": "MALLA ANTICAIDA",
-          "pesoTotalEstructura": 0.0
+          "pesoTotalEstructura": 2983.0
         },
         {
           "estado": "Registrada",
