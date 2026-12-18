@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-18T10:36:35.8325847",
+  "fechaHoraActualizacion": "2026-12-18T11:29:43.3940813",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -789,6 +789,12 @@
           "nEntrega": "16",
           "entrega": "NIVEL 2 ESCALERA",
           "pesoTotalEstructura": 294.0
+        },
+        {
+          "estado": "Asignada",
+          "nEntrega": "17",
+          "entrega": "LARGUERO POLIPASTO",
+          "pesoTotalEstructura": 0.0
         }
       ],
       "tiempos": [
@@ -2071,10 +2077,10 @@
           "pesoTotalEstructura": 6606.0
         },
         {
-          "estado": "Nueva",
+          "estado": "Pdte.Codificar",
           "nEntrega": "6",
           "entrega": "ESCALERAS",
-          "pesoTotalEstructura": 0.0
+          "pesoTotalEstructura": 6741.0
         },
         {
           "estado": "Registrada",
