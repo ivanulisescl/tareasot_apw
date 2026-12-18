@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-18T11:29:43.3940813",
+  "fechaHoraActualizacion": "2026-12-18T11:59:42.9489209",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -2077,7 +2077,7 @@
           "pesoTotalEstructura": 6606.0
         },
         {
-          "estado": "Pdte.Codificar",
+          "estado": "Pdte.Registrar",
           "nEntrega": "6",
           "entrega": "ESCALERAS",
           "pesoTotalEstructura": 6741.0
