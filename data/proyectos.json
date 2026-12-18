@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-18T10:06:35.8490506",
+  "fechaHoraActualizacion": "2026-12-18T10:36:35.8325847",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -1667,7 +1667,7 @@
           "pesoTotalEstructura": 416.0
         },
         {
-          "estado": "AsignadaProg",
+          "estado": "RevisarOT",
           "nEntrega": "19",
           "entrega": "MALLA ANTICAIDA",
           "pesoTotalEstructura": 2983.0
