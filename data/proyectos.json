@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-18T12:59:43.0486508",
+  "fechaHoraActualizacion": "2026-12-18T13:43:27.7757194",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -40,7 +40,7 @@
       "tiempos": [
         {
           "tecnico": "Daniel Rodriguez",
-          "horas": 24.75
+          "horas": 30.75
         },
         {
           "tecnico": "Javier Rodríguez",
@@ -261,7 +261,7 @@
         },
         {
           "tecnico": "Eduardo Gargantiel",
-          "horas": 23.75
+          "horas": 27.25
         }
       ]
     },
@@ -791,10 +791,10 @@
           "pesoTotalEstructura": 294.0
         },
         {
-          "estado": "Asignada",
+          "estado": "Pdte.Registrar",
           "nEntrega": "17",
           "entrega": "LARGUERO POLIPASTO",
-          "pesoTotalEstructura": 0.0
+          "pesoTotalEstructura": 20.0
         }
       ],
       "tiempos": [
