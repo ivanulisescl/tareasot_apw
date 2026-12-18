@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-18T08:54:02.6593718",
+  "fechaHoraActualizacion": "2026-12-18T09:36:35.9134935",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -1667,7 +1667,7 @@
           "pesoTotalEstructura": 416.0
         },
         {
-          "estado": "Compras",
+          "estado": "AsignadaProg",
           "nEntrega": "19",
           "entrega": "MALLA ANTICAIDA",
           "pesoTotalEstructura": 2983.0
@@ -2071,10 +2071,10 @@
           "pesoTotalEstructura": 6606.0
         },
         {
-          "estado": "Registrada",
+          "estado": "Nueva",
           "nEntrega": "6",
           "entrega": "ESCALERAS",
-          "pesoTotalEstructura": 6858.0
+          "pesoTotalEstructura": 0.0
         },
         {
           "estado": "Registrada",
