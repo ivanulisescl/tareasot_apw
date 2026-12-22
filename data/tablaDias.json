@@ -1,6 +1,6 @@
 {
   "Actual": {
-    "Nuevas": 6,
+    "Nuevas": 7,
     "Incompletas": 5,
     "Definidas": 96,
     "Asignadas": 125,
@@ -8,14 +8,14 @@
     "Calculadas": 0,
     "PdteComercializados": 0,
     "Ofertas": 108,
-    "Pedidos": 58,
+    "Pedidos": 60,
     "Tareas Internas": 2,
     "Ofertas Ing": 87,
     "Ofertas Autom": 21,
-    "Pedidos Ing": 38,
+    "Pedidos Ing": 40,
     "Pedidos Autom": 20,
     "Ofertas ISA": 1,
-    "Pedidos ISA": 80,
+    "Pedidos ISA": 79,
     "Ofertas VE": 1,
     "Pedidos VE": 12
   },
