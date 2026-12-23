@@ -1,5 +1,5 @@
 {
-  "fechaHoraActualizacion": "2026-12-22T11:34:18.3182068",
+  "fechaHoraActualizacion": "2026-12-23T08:43:37.2245829",
   "proyectos": [
     {
       "idProyecto": 78,
@@ -40,11 +40,11 @@
       "tiempos": [
         {
           "tecnico": "Daniel Rodriguez",
-          "horas": 39.0
+          "horas": 47.25
         },
         {
           "tecnico": "Javier Rodríguez",
-          "horas": 35.0
+          "horas": 37.0
         }
       ]
     },
@@ -136,7 +136,7 @@
       "tiempos": [
         {
           "tecnico": "Rubén Suárez",
-          "horas": 94.25
+          "horas": 102.5
         }
       ]
     },
@@ -253,7 +253,7 @@
       "tiempos": [
         {
           "tecnico": "Borja Lombardero",
-          "horas": 71.25
+          "horas": 74.75
         },
         {
           "tecnico": "Pablo Jesús Rodríguez",
@@ -1673,10 +1673,10 @@
           "pesoTotalEstructura": 416.0
         },
         {
-          "estado": "RevisarOT",
+          "estado": "Pdte.Codificar",
           "nEntrega": "19",
           "entrega": "MALLA ANTICAIDA",
-          "pesoTotalEstructura": 2983.0
+          "pesoTotalEstructura": 3348.0
         },
         {
           "estado": "Registrada",
